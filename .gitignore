@@ -1,0 +1,6 @@
+# Dieses Repository ist öffentlich: keine Schülerdaten
+*.json
+*.csv
+*.xls*
+*.ods
+*.pdf
