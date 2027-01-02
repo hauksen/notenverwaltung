@@ -1,5 +1,5 @@
 // Hält das Programm auf dem Gerät vor, damit es ohne Internet startet. Noten kommen hier nie vorbei.
-const LAGER = 'notenverwaltung-0.9.4-b8e01ced84';
+const LAGER = 'notenverwaltung-0.9.5-1e29c167f8';
 const DATEIEN = ['./', 'manifest.webmanifest', 'icon-180.png', 'icon-512.png'];
 
 self.addEventListener('install', (e) => {
